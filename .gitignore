@@ -1,0 +1,37 @@
+# Arquivos do Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+
+# Ambiente virtual
+venv/
+.env/
+env/
+*.env
+
+# Banco de dados local
+db.sqlite3
+
+# Configurações sensíveis
+*.secret
+*.key
+*.pem
+
+# Arquivos estáticos e de mídia
+staticfiles/
+media/
+
+# Arquivos de IDE
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Logs
+*.log
+
+# Arquivos temporários
+tmp/
+*.tmp

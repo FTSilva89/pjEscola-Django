@@ -1,0 +1,120 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cursos EaD Faesa</title>
+    <style>
+        /* Estilos gerais */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            text-align: center;
+        }
+
+        /* Cabeçalho */
+        header {
+            background-color: #003366;
+            color: white;
+            padding: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+        }
+
+        header img {
+            max-width: 150px;
+            margin-bottom: 10px;
+            border-radius: 8px;
+        }
+
+        /* Container dos cursos */
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+            padding: 40px 20px;
+        }
+
+        /* Estilos dos cards */
+        .curso {
+            background: white;
+            padding: 20px;
+            width: 320px;
+            box-shadow: 4px 4px 15px rgba(0, 0, 0, 0.1);
+            border-radius: 10px;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        /* Efeito hover nos cursos */
+        .curso:hover {
+            transform: translateY(-5px);
+            box-shadow: 6px 6px 20px rgba(0, 0, 0, 0.15);
+        }
+
+        /* Imagens dos cursos */
+        .curso img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+
+        /* Rodapé */
+        footer {
+            background-color: #003366;
+            color: white;
+            padding: 15px;
+            font-size: 14px;
+            text-align: center;
+            margin-top: 20px;
+        }
+
+        /* Responsividade */
+        @media (max-width: 768px) {
+            .container {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <img src="{% static 'core/imagens/faesa-768x620.jpg' %}" alt="FAESA Logo">
+    <h1>Cursos EaD Faesa</h1>
+</header>
+
+<div class="container">
+    <div class="curso">
+        <img src="{% static 'core/imagens/ADS.webp' %}" alt="Curso ADS">
+        <h2>Análise e Desenvolvimento de Sistemas</h2>
+        <p>Crie soluções inovadoras com programação, bancos de dados e desenvolvimento de software.</p>
+    </div>
+
+    <div class="curso">
+        <img src="{% static 'core/imagens/Redes.webp' %}" alt="Curso Redes">
+        <h2>Redes de Computadores</h2>
+        <p>Projete, implemente e proteja infraestruturas de redes para um mundo cada vez mais conectado.</p>
+    </div>
+
+    <div class="curso">
+        <img src="{% static 'core/imagens/Sistemas.webp' %}" alt="Curso SI">
+        <h2>Sistemas de Informação</h2>
+        <p>Transforme dados em estratégia e otimize processos com tecnologia e inovação.</p>
+    </div>
+</div>
+
+<footer>
+    <p>Contato: contato@faesa.br | Telefone: (27) 2121-2525</p>
+    <p>&copy; 2024 FAESA - Todos os direitos reservados.</p>
+</footer>
+
+</body>
+</html>
